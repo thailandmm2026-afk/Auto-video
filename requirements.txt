@@ -1,0 +1,7 @@
+gradio
+faster-whisper
+google-genai
+edge-tts
+opencv-python-headless
+numpy
+pillow
